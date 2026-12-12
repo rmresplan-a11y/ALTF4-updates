@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "product": "ALTF4",
+  "updated_at": "2026-12-12T00:00:00Z",
+  "apps": {
+    "panel": {
+      "version": "1.0.0",
+      "release_notes": "Initial GitHub update manifest.",
+      "package": null,
+      "sha256": null
+    },
+    "loader": {
+      "version": "1.0.0",
+      "release_notes": "Initial GitHub update manifest.",
+      "package": null,
+      "sha256": null
+    }
+  }
+}

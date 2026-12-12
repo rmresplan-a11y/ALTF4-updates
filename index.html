@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ALTF4 Release Panel</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+<header><div class="logo">A</div><div><b>ALTF4</b><small>GITHUB RELEASE PANEL</small></div><span class="pill">GITHUB ONLY</span></header>
+<section class="card">
+<p class="eyebrow">REPOSITORY CONNECTION</p><h1>Release control.</h1>
+<p class="muted">Connect to your public ALTF4 update repository. Your token is kept in page memory and is not saved.</p>
+<div class="grid">
+<label>GitHub owner<input id="owner" placeholder="your-username"></label>
+<label>Repository<input id="repo" placeholder="ALTF4-Updates"></label>
+<label class="wide">Fine-grained token<input id="token" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+</div>
+<button id="connect" class="primary">Check repository access</button><span id="connection" class="status">Not connected</span>
+</section>
+<section class="card">
+<p class="eyebrow">PUBLISH RELEASE</p><h2>Upload a new version</h2>
+<div class="grid">
+<label>Application<select id="app"><option value="panel">ALTF4 Panel</option><option value="loader">ALTF4 Loader</option></select></label>
+<label>Version<input id="version" placeholder="1.0.1"></label>
+<label class="wide">Release notes<textarea id="notes" rows="3" placeholder="What's new?"></textarea></label>
+<label class="wide">Package ZIP<input id="package" type="file" accept=".zip,application/zip"></label>
+</div>
+<button id="publish" class="primary" disabled>Publish GitHub release</button><p id="result" class="status"></p>
+</section>
+<section class="card">
+<p class="eyebrow">CURRENT MANIFEST</p><pre id="manifest">Connect to your repository to load the manifest.</pre>
+</section>
+<footer>ALTF4 • Only publish files you own and intend to distribute publicly.</footer>
+</main><script src="app.js"></script>
+</body></html>
